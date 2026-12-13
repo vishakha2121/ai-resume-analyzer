@@ -59036,14 +59036,3 @@ ENV/
 *.sqlite3
 .env
 .env.local
-*.log
-
-# ==========================================
-# REACT / VITE (Frontend)
-# ==========================================
-node_modules/
-dist/
-dist-ssr/
-*.local
-.vite/
-
